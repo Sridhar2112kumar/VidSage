@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated data & cache
+faiss_indexes/
+__pycache__/
+*.pyc
+
+# IDE & OS files
+.vscode/
+Thumbs.db
+.DS_Store
